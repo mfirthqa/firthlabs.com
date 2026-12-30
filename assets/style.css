@@ -10,7 +10,7 @@ h1{font-size:clamp(2.2rem,5.5vw,3.6rem);font-weight:800}h2{font-size:clamp(1.5re
 .site-header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.85);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;font-size:1.1rem;letter-spacing:-.02em}
-.mark{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--accent);color:#fff;font-size:.8rem;letter-spacing:0}
+.mark{width:32px;height:32px;border-radius:9px;display:block}
 nav{display:flex;gap:4px}nav a{color:var(--ink2);text-decoration:none;font-weight:600;font-size:.92rem;padding:8px 10px;border-radius:10px}
 nav a:hover,nav a[aria-current]{background:var(--accent2);color:var(--accent)}
 @media(max-width:420px){nav a{padding:6px 7px;font-size:.84rem}.brand{font-size:1rem}}
